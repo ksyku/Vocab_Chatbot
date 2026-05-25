@@ -56,10 +56,6 @@ vocab-app-oop/
 
 ### 1. 저장소 클론
 
-```bash
-git clone https://github.com/your-username/vocab-app-oop.git
-cd vocab-app-oop
-```
 
 ### 2. Hugging Face API 토큰 발급
 
