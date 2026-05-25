@@ -1,0 +1,48 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "name": "TOEIC 빈출 단어",
+      "words": [
+        {
+          "en": "allocate",
+          "ko": "할당하다, 배분하다"
+        },
+        {
+          "en": "scrutinize",
+          "ko": "면밀히 조사하다"
+        },
+        {
+          "en": "collaborate",
+          "ko": "협력하다, 공동 작업하다"
+        },
+        {
+          "en": "implement",
+          "ko": "실행하다, 시행하다"
+        },
+        {
+          "en": "acquire",
+          "ko": "획득하다, 습득하다"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "일상 표현",
+      "words": [
+        {
+          "en": "spontaneous",
+          "ko": "즉흥적인, 자연스러운"
+        },
+        {
+          "en": "resilient",
+          "ko": "회복력 있는, 탄력적인"
+        },
+        {
+          "en": "overwhelm",
+          "ko": "압도하다, 벅차게 하다"
+        }
+      ]
+    }
+  ]
+}

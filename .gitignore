@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# 환경변수 (절대 커밋하지 마세요!)
+backend/.env
+
+# Node
+node_modules/
+dist/
+.DS_Store
+
+# 데이터 (선택: 포함하려면 이 줄 제거)
+data/vocab.json
